@@ -42,7 +42,7 @@ prisoners-dilemma-psychopy/
 ├── experiment.py        # Main experiment script & live chart generator
 ├── README.md            # Project documentation, payoff matrix, and data dictionary
 ├── .gitignore
-└── data/                # Auto-generated trial CSVs and summary PNG charts
+└── data/                # Example CSV and summary PNG charts
 ```
 
 ## References
