@@ -7,7 +7,7 @@ The repository contains a PsychoPy behavioral experiment investigating how worki
 
 ## The Prisoner's Dilemma Task
 
-The **Prisoner's Dilemma** is a classic behavioral economics paradigm that measures the tension between **cooperation** (mutual benefit) and **defection** (betrayal). In this experiment, it is framed as a **Crisis Resource Allocation Task** where you and a partner manage emergency medical supplies over 20 rounds (both starting with **10 points**).
+The **Prisoner's Dilemma** is a classic behavioral economics task that measures the tension between **cooperation** (mutual benefit) and **defection** (betrayal). In this experiment, it is framed as a **Crisis Resource Allocation Task** where you and a partner manage emergency medical supplies over 20 rounds (both starting with **10 points**).
 
 ## Cognitive Load Method (Dual-Task Paradigm)
 
