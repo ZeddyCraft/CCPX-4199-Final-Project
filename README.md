@@ -53,7 +53,8 @@ The participant and the partner each begin with a baseline of **10 points** (ens
 prisoners-dilemma-psychopy/
 ├── Final Project.py     # Main experiment script & live chart generator
 ├── README.md            # Project documentation, payoff matrix, and data dictionary
-└── data/                # Example CSV and summary PNG charts
+├── example_coop_by_load.png  # Project documentation, payoff matrix, and data dictionary
+└── example_participant_data.csv  # Example CSV and summary PNG charts
 ```
 
 ## How to Run the Experiment in PsychoPy
