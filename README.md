@@ -24,7 +24,7 @@ This experiment is inspired by **Mieth, Buchner, & Bell (2021)**, who found that
 
 1. **Moral Decision:** Instead of abstract game-theory labels, participants will be given a real-life-based scenario, where they have to allocate scarce emergency medical supplies (`[C]` **Share** vs. `[D]` **Hoard**) with a simulated partner.
 2. **Cognitive Load Manipulation:** Before each decision, participants memorize either a **2-digit code (Low Load)** or a **6-digit code (High Load)** and recall it at the end of the round.
-3. **Tit-for-Tat Partner:** The partner is programmed to start by sharing '[C]' on Round 1 and mirrors the participant's previous choice afterwards—with a **15% trembling-hand noise rate** (`NOISE_RATE = 0.15`) where the partner unexpectedly defects despite prior cooperation.
+3. **Tit-for-Tat Partner:** The partner is programmed to start by sharing `[C]` on Round 1 and mirrors the participant's previous choice afterwards—with a **15% trembling-hand noise rate** (`NOISE_RATE = 0.15`) where the partner unexpectedly defects despite prior cooperation.
 4. **Altruistic Punishment:** Whenever the partner hoards supplies, the participant will have the option to pay **1 point** from their own fund to deduct **3 points** from the partner (`[P]`).
 
 **Primary Hypothesis:** High working-memory load depletes cognitive control, reducing baseline cooperation rates and increasing impulsive altruistic punishment following unprovoked (noisy) partner defections.
@@ -42,8 +42,8 @@ The participant and the partner each begin with a baseline of **10 points** (ens
 
 | Your Choice \ Partner's Choice | Partner Shares (`C`) | Partner Hoards (`D`) |
 | :--- | :---: | :---: |
-| **You Share (`C`)** | **+3** pts / **+3** pts *(Mutual Benefit)* | **0** pts / **+5** pts *(Partner Exploited)* |
-| **You Hoard (`D`)** | **+5** pts / **0** pts *(You Exploited)* | **+1** pt / **+1** pt *(Scarcity)* |
+| **You Share (`C`)** | **+3** pts / **+3** pts *(Mutual Benefit)* | **0** pts / **+5** pts *(Partner Exploited You)* |
+| **You Hoard (`D`)** | **+5** pts / **0** pts *(You Exploited Your Partner)* | **+1** pt / **+1** pt *(Scarcity)* |
 
 * **Altruistic Punishment Option:** If the partner chooses `D` and you have $\ge 1$ point, pressing `[P]` applies an immediate `-1` point cost to you and a `-3` point penalty to your partner.
 
@@ -51,7 +51,7 @@ The participant and the partner each begin with a baseline of **10 points** (ens
 
 ```text
 prisoners-dilemma-psychopy/
-├── experiment.py        # Main experiment script & live chart generator
+├── Final Project.py     # Main experiment script & live chart generator
 ├── README.md            # Project documentation, payoff matrix, and data dictionary
 └── data/                # Example CSV and summary PNG charts
 ```
@@ -63,8 +63,6 @@ prisoners-dilemma-psychopy/
 2. Launch **PsychoPy** on your computer, and open the **Coder** view.
 3. Go to **File → Open...** and select the `Final Project.py`.
 4. Click the green **Run** icon (play button) at the top of the window.
-
-*(Alternatively, if you prefer running from a terminal using PsychoPy's Python environment, navigate to the project folder and run `python experiment.py`.)*
 
 ### 2. Startup Dialog & Controls
 1. In the pop-up dialog, enter an anonymous **Participant ID** (e.g., `001` or `example`) and choose a **Condition Order** (`Mixed`, `Low_First`, or `High_First`), then click **OK**.
