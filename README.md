@@ -5,7 +5,7 @@ Final Project for CCPX 4199: Programming for Psychologists class
 
 # Crisis Resource Allocation Task: Moral Decision-Making Under Cognitive Load
 
-A PsychoPy behavioral experiment investigating how working-memory load influences decision-making in cooperation, retaliation, and altruistic punishment through a **Iterated Prisoner's Dilemma (Tit-for-Tat)** inspired game.
+The repository contains a PsychoPy behavioral experiment investigating how working-memory load influences decision-making in cooperation, retaliation, and altruistic punishment through a **Iterated Prisoner's Dilemma (Tit-for-Tat)** inspired game.
 
 ---
 
@@ -13,7 +13,7 @@ A PsychoPy behavioral experiment investigating how working-memory load influence
 
 This experiment is inspired by **Mieth, Buchner, & Bell (2021)**, who found that adding a secondary cognitive-load task during a Prisoner's Dilemma game with a costly punishment option decreases both cooperation and moral punishment. Building on that dual-task paradigm, this PsychoPy experiment combines a **Iterated Prisoner's Dilemma (Tit-for-Tat)** game with a working-memory task to test how cognitive load affects prosocial sharing, retaliation, and altruistic punishment:
 
-1. **Moral Framing:** Instead of abstract game-theory labels, participants allocate scarce emergency medical supplies (`[C]` **Share** vs. `[D]` **Hoard**) with a simulated partner.
+1. **Moral Decision:** Instead of abstract game-theory labels, participants will be given a real-life-based scenario, where they have to allocate scarce emergency medical supplies (`[C]` **Share** vs. `[D]` **Hoard**) with a simulated partner.
 2. **Cognitive Load Manipulation:** Before each decision, participants memorize either a **2-digit code (Low Load)** or a **6-digit code (High Load)** and recall it at the end of the round.
 3. **Tit-for-Tat Partner:** The partner is programmed to start by sharing '[C]' on Round 1 and mirrors the participant's previous choice afterwards—with a **15% trembling-hand noise rate** (`NOISE_RATE = 0.15`) where the partner unexpectedly defects despite prior cooperation.
 4. **Altruistic Punishment:** Whenever the partner hoards supplies, the participant will have the option to pay **1 point** from their own fund to deduct **3 points** from the partner (`[P]`).
